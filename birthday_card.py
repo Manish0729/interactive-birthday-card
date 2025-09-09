@@ -3,21 +3,11 @@ from datetime import datetime, timedelta
 
 # Page configuration
 st.set_page_config(
-    page_title="Interactive Birthday Card - Learning Project",
+    page_title="Happy Birthday Priti! 🎂",
     page_icon="🎂",
     layout="wide",
     initial_sidebar_state="collapsed"
 )
-
-# Add a learning disclaimer
-st.markdown("""
-<div style="text-align: center; padding: 10px; background: rgba(255, 255, 255, 0.1); border-radius: 10px; margin-bottom: 20px;">
-    <p style="color: #666; font-size: 0.9rem; margin: 0;">
-        📚 <strong>Learning Project:</strong> This is a demo interactive birthday card built with Streamlit for educational purposes. 
-        Features include animations, interactive elements, and responsive design.
-    </p>
-</div>
-""", unsafe_allow_html=True)
 
 # Initialize session state
 if 'sections_unlocked' not in st.session_state:
